@@ -44,7 +44,8 @@
   <p><strong>Passwords</strong> you save in Tucket (with the email or username and website) are only ever kept inside
   the secret folder, encrypted with your passphrase. When you copy one, it is copied to this device only and cleared
   from the clipboard after 90 seconds.</p>
-  <p>Subscriptions, birthdays and the number of glasses of water you log are kept on your device like any other item.</p>
+  <p>Subscriptions, birthdays, the number of glasses of water you log and the daily mood you tap are kept on your device
+  like any other item.</p>
   <p>Tucket also keeps a few settings on your device, such as whether you allow a spoken passphrase and how many
   unlock attempts have been made, so it can slow down repeated wrong guesses.</p>
 
@@ -61,6 +62,9 @@
     <li><strong>Camera and Photos</strong> — only to take, scan or choose a picture or document you want to save or read.
       Tucket only sees the pictures you pick. Finding the edges of a document and reading text happen on your device.
       If you choose Save Image when sharing a document page, iOS asks once for permission to add it to your Photos.</li>
+    <li><strong>Face ID or Touch ID</strong> — only if you turn on Unlock with Face ID in the secret folder. The folder’s
+      key is then kept in this iPhone’s Keychain and can only be read after Face ID or Touch ID succeeds. Tucket never
+      sees your face or fingerprint data; iOS checks it. Turning the option off removes the key.</li>
     <li><strong>Motion &amp; Fitness</strong> — only if you tap Count my steps. Tucket reads today’s step count and
       distance from your iPhone’s built-in motion sensor to show your progress. These numbers are read on your device,
       are not stored by Tucket, and are never sent anywhere. Tucket does not use HealthKit.</li>
