@@ -24,7 +24,7 @@
 <body>
 <main>
   <h1>Tucket Privacy Policy</h1>
-  <p class="meta">Effective 29 November 2026 · Tucket for iPhone and iPad</p>
+  <p class="meta">Effective 30 November 2026 · Tucket for iPhone and iPad</p>
 
   <div class="summary">
     <p><strong>In short:</strong> everything you put in Tucket stays on your device. Tucket has no accounts, no ads,
@@ -41,6 +41,10 @@
   <p>Items in the <strong>secret folder</strong> are also encrypted with a key made from your passphrase
   (AES-GCM, with the key derived using PBKDF2). Tucket does not store your passphrase, and we cannot recover it or open
   your secret folder for you.</p>
+  <p><strong>Passwords</strong> you save in Tucket (with the email or username and website) are only ever kept inside
+  the secret folder, encrypted with your passphrase. When you copy one, it is copied to this device only and cleared
+  from the clipboard after 90 seconds.</p>
+  <p>Subscriptions, birthdays and the number of glasses of water you log are kept on your device like any other item.</p>
   <p>Tucket also keeps a few settings on your device, such as whether you allow a spoken passphrase and how many
   unlock attempts have been made, so it can slow down repeated wrong guesses.</p>
 
@@ -57,8 +61,12 @@
     <li><strong>Camera and Photos</strong> — only to take, scan or choose a picture or document you want to save or read.
       Tucket only sees the pictures you pick. Finding the edges of a document and reading text happen on your device.
       If you choose Save Image when sharing a document page, iOS asks once for permission to add it to your Photos.</li>
-    <li><strong>Notifications</strong> — to alert you about reminders you set. Reminders are scheduled on your device.
-      Reminders in the secret folder appear without their title or details.</li>
+    <li><strong>Motion &amp; Fitness</strong> — only if you tap Count my steps. Tucket reads today’s step count and
+      distance from your iPhone’s built-in motion sensor to show your progress. These numbers are read on your device,
+      are not stored by Tucket, and are never sent anywhere. Tucket does not use HealthKit.</li>
+    <li><strong>Notifications</strong> — to alert you about reminders you set, upcoming subscription payments, free
+      trials ending and birthdays, and, if you turn them on, water and walking reminders. All alerts are scheduled on
+      your device. Items in the secret folder appear without their title or details.</li>
   </ul>
   <p>You can change any of these permissions at any time in the iPhone Settings app.</p>
 
