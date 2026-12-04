@@ -24,7 +24,7 @@
 <body>
 <main>
   <h1>Tucket Privacy Policy</h1>
-  <p class="meta">Effective 30 November 2026 · Tucket for iPhone and iPad</p>
+  <p class="meta">Effective 4 December 2026 · Tucket for iPhone and iPad</p>
 
   <div class="summary">
     <p><strong>In short:</strong> everything you put in Tucket stays on your device. Tucket has no accounts, no ads,
@@ -38,24 +38,36 @@
   <h2>What Tucket stores, and where</h2>
   <p>Tucket saves what you create — journal entries, notes, shopping lists, saved words, reminders, scanned documents and any pictures you
   choose to keep — in the app’s own storage on your device. iOS keeps these files encrypted while your device is locked.</p>
-  <p>Items in the <strong>secret folder</strong> are also encrypted with a key made from your passphrase
-  (AES-GCM, with the key derived using PBKDF2). Tucket does not store your passphrase, and we cannot recover it or open
+  <p>Items in the <strong>secret folder</strong> are also encrypted with a key made from your password
+  (AES-GCM, with the key derived using PBKDF2). Tucket does not store your password, and we cannot recover it or open
   your secret folder for you.</p>
   <p><strong>Passwords</strong> you save in Tucket (with the email or username and website) are only ever kept inside
-  the secret folder, encrypted with your passphrase. When you copy one, it is copied to this device only and cleared
+  the secret folder, encrypted with your secret folder password. When you copy one, it is copied to this device only and cleared
   from the clipboard after 90 seconds.</p>
-  <p>Subscriptions, birthdays, the number of glasses of water you log and the daily mood you tap are kept on your device
+  <p>Subscriptions, birthdays, alarms, the number of glasses of water you log and the daily mood you tap are kept on your device
   like any other item.</p>
-  <p>Tucket also keeps a few settings on your device, such as whether you allow a spoken passphrase and how many
+  <p><strong>Period tracking.</strong> If you log your period, the start and end dates you enter are kept only on your
+  device, in a file iOS keeps encrypted while your device is locked. Predictions of your next period and fertile window
+  are worked out on your device from those dates. Period data is never sent to us or anyone else, is not shared with
+  HealthKit, and is only included in a Tucket backup file you choose to make. Predictions are estimates and are not
+  medical advice or a method of contraception.</p>
+  <p>Tucket also keeps a few settings on your device, such as whether you allow a spoken password, the order of your Library tabs, which tabs you have locked, and how many
   unlock attempts have been made, so it can slow down repeated wrong guesses.</p>
 
   <h2>What Tucket sends to us</h2>
-  <p>Nothing. Tucket does not connect to the internet, does not create an account, and does not collect, sell or share
-  personal data. It contains no advertising, analytics or tracking code.</p>
+  <p>Nothing. Tucket does not create an account, and does not collect, sell or share personal data. It contains no
+  advertising, analytics or tracking code. Your notes, lists, documents and other content never leave your device
+  unless you share or back them up yourself.</p>
+
+  <h2>Tucket Plus purchases</h2>
+  <p>Tucket Plus is a one-time in-app purchase. Buying or restoring it is handled entirely by Apple through the App Store.
+  Tucket asks the App Store whether your Apple Account owns Tucket Plus, and whether you first downloaded an earlier
+  version of Tucket, so early supporters get it free. We receive sales reports from Apple that do not identify you;
+  we never see your name, Apple Account or payment details.</p>
 
   <h2>Permissions Tucket asks for</h2>
   <ul>
-    <li><strong>Microphone and Speech Recognition</strong> — only when you tap to speak a request or your passphrase.
+    <li><strong>Microphone and Speech Recognition</strong> — only when you tap to speak a request or your password.
       Tucket asks iOS to turn speech into text on your device and does not keep recordings. The system permission
       message is written by Apple and describes speech recognition in general; Tucket itself only uses on-device
       recognition.</li>
@@ -68,8 +80,11 @@
     <li><strong>Motion &amp; Fitness</strong> — only if you tap Count my steps. Tucket reads today’s step count and
       distance from your iPhone’s built-in motion sensor to show your progress. These numbers are read on your device,
       are not stored by Tucket, and are never sent anywhere. Tucket does not use HealthKit.</li>
+    <li><strong>Alarms</strong> — only if you set an alarm. On iOS 26 and later Tucket asks to schedule alarms so they ring
+      like the Clock app, even in silent mode. Alarms are scheduled on your device.</li>
     <li><strong>Notifications</strong> — to alert you about reminders you set, upcoming subscription payments, free
-      trials ending and birthdays, and, if you turn them on, water and walking reminders. All alerts are scheduled on
+      trials ending and birthdays, and, if you turn them on, water and walking reminders and a reminder before your next
+      period. All alerts are scheduled on
       your device. Items in the secret folder appear without their title or details.</li>
   </ul>
   <p>You can change any of these permissions at any time in the iPhone Settings app.</p>
@@ -81,11 +96,11 @@
 
   <h2>Backups</h2>
   <p>If you back up your device with iCloud Backup or to a computer, iOS includes Tucket’s data in that backup. Those
-  backups are handled by Apple or by your computer, not by us. Secret-folder items stay encrypted with your passphrase
+  backups are handled by Apple or by your computer, not by us. Secret-folder items stay encrypted with your password
   inside the backup.</p>
   <p>You can also create a <strong>Tucket backup file</strong> yourself and save it wherever you choose, such as
   iCloud Drive or your computer. The file is encrypted with a backup password you pick (AES-GCM, with the key derived
-  using PBKDF2); secret-folder items inside it also stay locked with their own passphrase. We never receive these files
+  using PBKDF2); secret-folder items inside it also stay locked with their own password. We never receive these files
   and cannot open them or recover the password.</p>
 
   <h2>Sharing</h2>
