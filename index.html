@@ -26,6 +26,9 @@
   details p { margin: 10px 0 0; }
   .contact { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px 20px; }
   a { color: var(--green); }
+  .download { display: inline-block; margin: 0 0 22px; padding: 11px 20px; border-radius: 12px; background: #000; color: #fff;
+              font-weight: 600; text-decoration: none; }
+  .download:hover { background: #222; }
   footer { margin-top: 44px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 15px; }
 </style>
 </head>
@@ -39,6 +42,8 @@
     </div>
   </header>
 
+  <a class="download" href="https://apps.apple.com/app/id6840467119">Download on the App Store</a>
+
   <div class="summary">
     <p>Tucket keeps journal entries, notes, shopping lists, saved words or facts, reminders and scanned documents on your device.
     Speak or type a request, scan a picture to pull out text, and keep private items in an encrypted secret folder.
@@ -50,9 +55,9 @@
   <details>
     <summary>I got a new iPhone. How do I move my Tucket data?</summary>
     <p>Tucket’s data is included in your iPhone’s iCloud Backup or computer backup. Set up the new iPhone from that
-    backup and Tucket comes back with everything, including your secret folder (unlock it with your passphrase).</p>
-    <p>You can also tap the backup button on the Today screen to save a password-protected <strong>.tucket</strong>
-    file, then open the same screen on the new device and choose Restore. Restoring adds items and never deletes any.</p>
+    backup and Tucket comes back with everything, including your secret folder (unlock it with your password).</p>
+    <p>You can also tap the gear on Home, then <strong>Back up your Tucket</strong>, to save a password-protected <strong>.tucket</strong>
+    file, then open the same place on the new device and choose Restore. Restoring adds items and never deletes any.</p>
   </details>
 
   <details>
@@ -63,9 +68,9 @@
   </details>
 
   <details>
-    <summary>I forgot my secret folder passphrase or backup password.</summary>
+    <summary>I forgot my secret folder password or backup password.</summary>
     <p>Neither can be reset. Tucket never stores them and we never receive them, which is what keeps your private items
-    private. Keep your passphrase somewhere you can find it independently, such as a password manager.</p>
+    private. Keep your password somewhere you can find it independently, such as a password manager.</p>
   </details>
 
   <details>
@@ -76,7 +81,7 @@
 
   <details>
     <summary>How do I scan my ID card or passport?</summary>
-    <p>Tap <strong>Scan a document</strong> on the Today screen. Hold the camera over the document: Tucket finds the
+    <p>Open the <strong>Documents</strong> tab and tap <strong>Scan a document</strong> at the top. Hold the camera over the document: Tucket finds the
     edges, crops and straightens the page. For cards, scan the front and then the back. Choose a label such as ID card
     or Passport, add an expiry date if you like, and save. We recommend keeping identity documents in the secret folder.</p>
     <p>To print or send a copy, open the document and tap <strong>Share or save a copy</strong>, then choose PDF or
@@ -85,7 +90,7 @@
 
   <details>
     <summary>How do I change the language or switch to dark mode?</summary>
-    <p>Tap the gear on the Today screen to open Settings. Choose a language for Tucket (close and reopen the app to apply
+    <p>Tap the gear at the top left of Home to open Settings. Choose a language for Tucket (close and reopen the app to apply
     it), an appearance (automatic, light or dark), a writing style and which screen Tucket opens on.</p>
   </details>
 
