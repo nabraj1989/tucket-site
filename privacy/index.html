@@ -24,11 +24,11 @@
 <body>
 <main>
   <h1>Tucket Privacy Policy</h1>
-  <p class="meta">Effective 4 December 2026 · Tucket for iPhone and iPad</p>
+  <p class="meta">Effective 10 December 2026 · Tucket for iPhone and iPad</p>
 
   <div class="summary">
     <p><strong>In short:</strong> everything you put in Tucket stays on your device. Tucket has no accounts, no ads,
-    no analytics and no servers. We, the makers of Tucket, cannot see your notes, lists, reminders, pictures or journal.</p>
+    no analytics and no servers. We, the makers of Tucket, cannot see your notes, lists, reminders, pictures, voice memos or journal.</p>
   </div>
 
   <h2>Who we are</h2>
@@ -41,6 +41,12 @@
   <p>Items in the <strong>secret folder</strong> are also encrypted with a key made from your password
   (AES-GCM, with the key derived using PBKDF2). Tucket does not store your password, and we cannot recover it or open
   your secret folder for you.</p>
+  <p><strong>Voice memos.</strong> When you record a voice memo, the recording is saved as an audio file in Tucket’s
+  storage on your device, protected by iOS file encryption. Recordings in the secret folder are also encrypted with your
+  secret folder password’s key and are only opened in memory to play them. While you are recording, the unfinished
+  recording is kept in a temporary file on your device so it isn’t lost if a call interrupts or Tucket is closed; it is
+  removed when you save or discard the recording. If you choose Transcribe, the words are worked out on your device and
+  saved with the memo. Recordings and transcripts are never sent to us or anyone else.</p>
   <p><strong>Passwords</strong> you save in Tucket (with the email or username and website) are only ever kept inside
   the secret folder, encrypted with your secret folder password. When you copy one, it is copied to this device only and cleared
   from the clipboard after 90 seconds.</p>
@@ -51,7 +57,11 @@
   are worked out on your device from those dates. Period data is never sent to us or anyone else, is not shared with
   HealthKit, and is only included in a Tucket backup file you choose to make. Predictions are estimates and are not
   medical advice or a method of contraception.</p>
-  <p>Tucket also keeps a few settings on your device, such as whether you allow a spoken password, the order of your Library tabs, which tabs you have locked, and how many
+  <p>So you can carry on where you left off, Tucket keeps unsaved work (such as a half-written note) and the screen you
+  were on in a file on your device, encrypted with a key that stays on this device and is not included in device backups.
+  Unsaved work from the secret folder is also encrypted with your secret folder password’s key. It is cleared when you
+  save or discard the work.</p>
+  <p>Tucket also keeps a few settings on your device, such as your theme and app icon, the order of your Library tabs, which tabs you have locked, and how many
   unlock attempts have been made, so it can slow down repeated wrong guesses.</p>
 
   <h2>What Tucket sends to us</h2>
@@ -67,10 +77,11 @@
 
   <h2>Permissions Tucket asks for</h2>
   <ul>
-    <li><strong>Microphone and Speech Recognition</strong> — only when you tap to speak a request or your password.
-      Tucket asks iOS to turn speech into text on your device and does not keep recordings. The system permission
-      message is written by Apple and describes speech recognition in general; Tucket itself only uses on-device
-      recognition.</li>
+    <li><strong>Microphone and Speech Recognition</strong> — only when you tap to speak a request, record a voice memo,
+      or choose to transcribe one. When you speak a request, iOS turns your speech into text on your device and no
+      recording is kept. When you record a voice memo, the recording is saved on your device as described above, and it
+      keeps recording if you lock your device or switch apps until you pause or save it. Speech recognition in Tucket
+      only ever runs on your device; nothing you say is sent to Apple’s servers or to us.</li>
     <li><strong>Camera and Photos</strong> — only to take, scan or choose a picture or document you want to save or read.
       Tucket only sees the pictures you pick. Finding the edges of a document and reading text happen on your device.
       If you choose Save Image when sharing a document page, iOS asks once for permission to add it to your Photos.</li>
@@ -100,16 +111,18 @@
   inside the backup.</p>
   <p>You can also create a <strong>Tucket backup file</strong> yourself and save it wherever you choose, such as
   iCloud Drive or your computer. The file is encrypted with a backup password you pick (AES-GCM, with the key derived
-  using PBKDF2); secret-folder items inside it also stay locked with their own password. We never receive these files
+  using PBKDF2) and includes your voice memo recordings; secret-folder items and recordings inside it also stay locked
+  with their own password. We never receive these files
   and cannot open them or recover the password.</p>
 
   <h2>Sharing</h2>
-  <p>Tucket does not share anything on its own. When you choose to share a document as a PDF or picture, iOS shows its
+  <p>Tucket does not share anything on its own. When you choose to share a document as a PDF or picture, or a voice memo
+  as an audio file, iOS shows its
   share sheet and the copy goes only to the app or person you pick; Tucket deletes its temporary copy afterwards.
   A backup file goes only where you choose to save it.</p>
 
   <h2>Deleting your data</h2>
-  <p>You can delete any item inside Tucket. Deleting the app removes everything Tucket stored on the device. Copies in
+  <p>You can delete any item inside Tucket. Deleting a voice memo also deletes its recording from your device. Deleting the app removes everything Tucket stored on the device. Copies in
   older device backups remain until those backups are replaced or deleted.</p>
 
   <h2>Children</h2>
